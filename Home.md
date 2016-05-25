@@ -1,5 +1,5 @@
 
-### Introducción
+# Introducción
 
 Bienvenidos a la aplicación de consulta de RSS.
 Con esta aplicación podrá estar al tanto de noticias y artículos importantes para usted.
